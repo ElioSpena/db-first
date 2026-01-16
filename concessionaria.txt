@@ -1,0 +1,17 @@
+AUTO USATE
+
+id UNSIGNED BIGINT - PRIMARY KEY (UNIQUE, NOT NULL) - AUTO_INCREMENT
+immagine TEXT - UNIQUE - NOT NULL
+marca VARCHAR(255) - NOT NULL
+modello VARCHAR(255) - NOT NULL
+potenza VARCHAR(255) - NULL
+colore VARCHAR(255) - NOT NULL
+tipo_cambio VARCHAR(255) - NULL
+carburante VARCHAR(255) - NOT NULL
+consumo VARCHAR(255) - NULL
+anno_immatricolazione YEAR - NOT NULL
+chilometraggio FLOAT(9, 3) - NOT NULL
+usura VARCHAR(255) - NULL
+prezzo_eur DECIMAL(8,2) - NULL
+rateizzabile TINYINT - NOT NULL
+note_venditore TEXT - NULL 
